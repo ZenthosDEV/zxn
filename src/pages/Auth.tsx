@@ -36,7 +36,7 @@ export function Join() {
   }
   return (
     <PublicShell><main className="auth"><div className="card form">
-      <h1>Join the workspace</h1>
+      <h1 style={{"textAlign": "center"}}>Join the workspace</h1>
       {error && <p className="notice bad" role="alert">{error}</p>}
       <button type="button" className="btn primary big" disabled={busy} onClick={() => void google()}><GoogleMark />{busy ? 'Please wait…' : 'Continue with Google'}</button>
     </div></main></PublicShell>
