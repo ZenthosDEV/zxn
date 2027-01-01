@@ -1,0 +1,32 @@
+{
+  "name": "zxn-work-management",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "node --test tests/schema.test.mjs tests/duration.test.mjs tests/google-admin.test.mjs",
+    "set-admin": "node --env-file=.env scripts/set-admin.mjs",
+    "test:server": "node tests/supabase-emulator.mjs",
+    "dev:test": "vite --mode emulator --port 5174"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^6.0.2",
+    "@supabase/supabase-js": "^2.121.0",
+    "lucide-react": "^1.98.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.4",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "ws": "^8.23.4"
+  }
+}
